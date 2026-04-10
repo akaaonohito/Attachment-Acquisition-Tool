@@ -1,0 +1,12 @@
+2026-04-10 14:56:57 - AppLogger - WARNING - 切断エラー: command CLOSE illegal in state AUTH, only allowed in states SELECTED
+2026-04-10 14:57:01 - AppLogger - ERROR - 検索・取得エラー: SEARCH command error: BAD [b'Error in IMAP command SEARCH: Invalid search date parameter (0.001 + 0.000 secs).']
+2026-04-10 15:00:10 - AppLogger - WARNING - 切断エラー: command CLOSE illegal in state AUTH, only allowed in states SELECTED
+2026-04-10 15:11:58 - AppLogger - ERROR - IMAP接続エラー。サーバーの設定を確認してください: b'[AUTHENTICATIONFAILED] Authentication failed.'
+2026-04-10 15:12:13 - AppLogger - WARNING - 切断エラー: command CLOSE illegal in state AUTH, only allowed in states SELECTED
+2026-04-10 15:13:05 - AppLogger - ERROR - 検索・取得エラー: SEARCH command error: BAD [b'Error in IMAP command SEARCH: Invalid search date parameter (0.001 + 0.000 secs).']
+2026-04-10 15:19:52 - AppLogger - WARNING - 切断エラー: command CLOSE illegal in state AUTH, only allowed in states SELECTED
+2026-04-10 15:38:34 - AppLogger - WARNING - 切断エラー: command CLOSE illegal in state AUTH, only allowed in states SELECTED
+2026-04-10 15:38:35 - AppLogger - ERROR - 検索・取得エラー: SEARCH command error: BAD [b'Error in IMAP command SEARCH: Invalid search date parameter (0.001 + 0.000 secs).']
+2026-04-10 15:40:49 - AppLogger - WARNING - 切断エラー: command CLOSE illegal in state AUTH, only allowed in states SELECTED
+2026-04-10 15:40:50 - AppLogger - ERROR - 検索・取得エラー: SEARCH command error: BAD [b'Error in IMAP command SEARCH: Invalid search date parameter (0.001 + 0.000 secs).']
+2026-04-10 15:45:08 - AppLogger - WARNING - 切断エラー: command CLOSE illegal in state AUTH, only allowed in states SELECTED
